@@ -19,7 +19,7 @@
     "vitepress": "^1.5.0",
     "vitepress-plugin-llmstxt": "^0.1.0",
     "vue": "^3.4.31",
-    "wrangler": "^3.64.0"
+    "wrangler": "^3.114.17"
   },
   "scripts": {
     "dev": "vitepress dev",
